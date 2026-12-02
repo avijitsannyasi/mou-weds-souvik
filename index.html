@@ -6,12 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#7a0f1f">
   <meta property="og:title" content="শুভবিবাহ · মৌ ও সৌভিক">
-  <meta property="og:description"
-    content="আচার্য্য বাড়ির বড় মেয়ের বিয়ে · শনিবার, ২৫শে অগ্রহায়ণ ১৪৩৩ (১২ ডিসেম্বর ২০২৬) · সুইটি ভিলা, বাদামতলা, ইছাপুর। আপনাদের সাদর আমন্ত্রণ।">
-  <meta name="description"
-    content="আচার্য্য বাড়ির বড় মেয়ের বিয়ে · শনিবার, ২৫শে অগ্রহায়ণ ১৪৩৩ (১২ ডিসেম্বর ২০২৬) · সুইটি ভিলা, বাদামতলা, ইছাপুর।">
+  <meta property="og:description" content="আচার্য্য বাড়ির বড় মেয়ের বিয়ে · শনিবার, ২৫শে অগ্রহায়ণ ১৪৩৩ (১২ ডিসেম্বর ২০২৬) · সুইটি ভিলা, বাদামতলা, ইছাপুর। আপনাদের সাদর আমন্ত্রণ।">
+  <meta name="description" content="আচার্য্য বাড়ির বড় মেয়ের বিয়ে · শনিবার, ২৫শে অগ্রহায়ণ ১৪৩৩ (১২ ডিসেম্বর ২০২৬) · সুইটি ভিলা, বাদামতলা, ইছাপুর।">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://avijitsannyasi.github.io/mou-weds-souvik/">
+  <meta property="og:url" content="https://avijitsannyasi.github.io/mou-weds-souvik/index.html">
   <meta property="og:image" content="https://avijitsannyasi.github.io/mou-weds-souvik/preview.jpg?v=2">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -7900,7 +7898,7 @@
       /* ---- share the invitation ---- */
       document.getElementById("share").addEventListener("click", function () {
         var text = "আচার্য্য বাড়ির বড় মেয়ের বিয়ে · মৌ ও সৌভিক · শনিবার, ২৫শে অগ্রহায়ণ (১২ ডিসেম্বর ২০২৬) · সুইটি ভিলা, ইছাপুর";
-        var url = location.href.split("#")[0];
+        var url = location.href.split("#")[0].split("?")[0]; if (url.slice(-1) === "/") url += "index.html"; /* the bare folder link has an old cached preview without an image */
         if (navigator.share) { navigator.share({ title: document.title, text: text, url: url }).catch(function () { }); return; }
         window.open("https://wa.me/?text=" + encodeURIComponent(text + " " + url), "_blank", "noopener");
       });
